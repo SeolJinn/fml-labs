@@ -1,16 +1,16 @@
 # FML Labs
 
-Solved laboratory notebooks for the FML course.
+Solved laboratory scripts (converted from the original notebooks) for the FML course.
 
-| Notebook | |
+| Script | |
 |---|---|
-| [lab01.ipynb](lab01.ipynb) | Laboratory 01 |
-| [lab02.ipynb](lab02.ipynb) | Laboratory 02 |
-| [lab03.ipynb](lab03.ipynb) | Laboratory 03 |
-| [lab04.ipynb](lab04.ipynb) | Laboratory 04 |
-| [lab05.ipynb](lab05.ipynb) | Laboratory 05 |
-| [lab06.ipynb](lab06.ipynb) | Laboratory 06 |
+| [lab01.py](lab01.py) | Laboratory 01 |
+| [lab02.py](lab02.py) | Laboratory 02 |
+| [lab03.py](lab03.py) | Laboratory 03 |
+| [lab04.py](lab04.py) | Laboratory 04 |
+| [lab05.py](lab05.py) | Laboratory 05 |
+| [lab06.py](lab06.py) | Laboratory 06 |
 
-The notebooks were written for Google Colab. To run them locally, put each
-notebook next to its lab's `Data/` folder; the Colab cell is skipped
+The labs were written as Google Colab notebooks. To run a script locally,
+put it next to its lab's `Data/` folder; the Colab cell is skipped
 automatically outside Colab.
